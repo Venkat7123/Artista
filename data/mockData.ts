@@ -1,0 +1,65 @@
+
+import { ArtPostType } from '../types';
+
+export const mockArtPosts: ArtPostType[] = [
+  {
+    id: 1,
+    artist: { name: 'Elena Petrova', avatar: 'https://picsum.photos/seed/a1/100/100' },
+    image: 'https://picsum.photos/seed/p1/600/700',
+    title: 'Crimson Tide',
+    description: 'An abstract exploration of movement and passion, captured in acrylic on canvas. The deep reds and blacks create a powerful emotional landscape.',
+    likes: 125,
+    price: 450,
+    category: 'Abstract',
+  },
+  {
+    id: 2,
+    artist: { name: 'Kenji Tanaka', avatar: 'https://picsum.photos/seed/a2/100/100' },
+    image: 'https://picsum.photos/seed/p2/600/750',
+    title: 'Kyoto Mist',
+    description: 'A serene watercolor painting depicting the early morning mist over the hills of Kyoto. Inspired by traditional Japanese ink wash techniques.',
+    likes: 230,
+    price: 800,
+    category: 'Watercolor',
+  },
+  {
+    id: 3,
+    artist: { name: 'Aisha Khan', avatar: 'https://picsum.photos/seed/a3/100/100' },
+    image: 'https://picsum.photos/seed/p3/600/600',
+    title: 'Geometric Harmony',
+    description: 'A digital creation exploring the intersection of geometry and nature. This piece plays with symmetry and vibrant colors to create a sense of balance.',
+    likes: 412,
+    price: 300,
+    category: 'Digital Art',
+  },
+  {
+    id: 4,
+    artist: { name: 'Marco Rossi', avatar: 'https://picsum.photos/seed/a4/100/100' },
+    image: 'https://picsum.photos/seed/p4/600/800',
+    title: 'The Sentinel',
+    description: 'A hand-carved sculpture from olive wood, representing a timeless guardian. The natural grain of the wood adds a unique character to the piece.',
+    likes: 95,
+    price: 1200,
+    category: 'Sculpture',
+  },
+   {
+    id: 5,
+    artist: { name: 'Elena Petrova', avatar: 'https://picsum.photos/seed/a1/100/100' },
+    image: 'https://picsum.photos/seed/p5/600/700',
+    title: 'Azure Dream',
+    description: 'Flowing blues and golds create a dreamlike seascape. This piece is about the calming power of the ocean and the vastness of the sky.',
+    likes: 350,
+    price: 650,
+    category: 'Abstract',
+  },
+  {
+    id: 6,
+    artist: { name: 'Carlos Gomez', avatar: 'https://picsum.photos/seed/a6/100/100' },
+    image: 'https://picsum.photos/seed/p6/600/700',
+    title: 'City at Dusk',
+    description: 'A vibrant oil painting of a bustling city street as the sun sets. The reflections on the wet pavement were a challenge and a joy to capture.',
+    likes: 188,
+    price: 950,
+    category: 'Oil Painting',
+  }
+];
